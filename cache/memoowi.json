@@ -48,22 +48,28 @@
     "my_commits": 117
   },
   "memoowi/aura-bot-detection-backend": {
-    "additions": 95897,
-    "commit_total": 329,
-    "deletions": 20676,
-    "my_commits": 325
+    "additions": 99753,
+    "commit_total": 372,
+    "deletions": 21367,
+    "my_commits": 368
+  },
+  "memoowi/aura-bot-detection-core": {
+    "additions": 801,
+    "commit_total": 8,
+    "deletions": 9,
+    "my_commits": 8
   },
   "memoowi/aura-bot-detection-frontend": {
-    "additions": 143874,
-    "commit_total": 363,
-    "deletions": 39563,
-    "my_commits": 360
+    "additions": 144313,
+    "commit_total": 364,
+    "deletions": 39573,
+    "my_commits": 361
   },
   "memoowi/aura-bot-detection-root": {
-    "additions": 15659,
-    "commit_total": 222,
-    "deletions": 2313,
-    "my_commits": 222
+    "additions": 19482,
+    "commit_total": 244,
+    "deletions": 2331,
+    "my_commits": 244
   },
   "memoowi/aura-edu-public": {
     "additions": 20048,
@@ -463,7 +469,7 @@
   },
   "memoowi/memoowi": {
     "additions": 1809,
-    "commit_total": 210,
+    "commit_total": 211,
     "deletions": 966,
     "my_commits": 76
   },
